@@ -35,7 +35,7 @@ const buildWavePath = ({
 };
 
 const VALUES = [
-  ["Inclusivité", "Une safe place pour les personnes LGBTQIA+, handicapées, racisées, ou porteuses d'une différence."],
+  ["Inclusivité", "Une safe place pour les personnes LGBTQIA+, en situation de handicap, ou porteuses d'une différence."],
   ["Féminisme", "Nous nous engageons à mettre en avant les femmes, trop peu représentées dans l'industrie musicale."],
   ["Climat", "Nous prenons au sérieux notre impact écologique : tournées raisonnées, productions sobres."],
   ["Diversité", "Un catalogue pluriel : styles, identités, régions du monde."],
@@ -151,7 +151,7 @@ export default function AboutPage() {
       <section className="px-[clamp(24px,4vw,56px)] py-[clamp(72px,9vw,110px)] grid grid-cols-[repeat(auto-fit,minmax(320px,1fr))] gap-14 items-center">
         <div
           className="grain aspect-[4/5] w-[64%] mx-auto"
-          style={{ background: "center/cover no-repeat url(/assets/allicyone.webp)" }}
+          style={{ background: "center/cover no-repeat url(/assets/allicyone2.jpeg)" }}
         />
         <div>
           <Eyebrow className="!text-magenta">Chloé · Allicyone</Eyebrow>
@@ -161,15 +161,15 @@ export default function AboutPage() {
           </h3>
           <p className="text-[16px] leading-[1.75] max-w-[560px]">
             Après une licence d&apos;Anglais et 3 années au Cours Florent
-            Musique, Chloé (Allicyone) cherche à se diversifier dans
-            l&apos;univers de la musique. Elle se passionne rapidement pour la
-            production phonographique et audiovisuelle en parallèle de son
-            propre projet artistique.
+            Musique, Chloé cherche à se diversifier dans l&apos;univers de la
+            musique, et se passionne de production phonographique et
+            audiovisuelle.
           </p>
           <p className="text-[16px] leading-[1.75] max-w-[560px]">
-            Grâce aux compétences et aux connaissances acquises pendant sa
-            formation, elle a développé une volonté d&apos;aider d&apos;autres
-            artistes dans leur carrière.
+            En parallèle de son propre projet artistique, elle a la volonté de
+            développer et d&apos;aider d&apos;autres artistes à développer leur
+            direction artistique, grâce aux compétences et aux connaissances
+            diversifiées qu&apos;elle a pu acquérir au Cours Florent.
           </p>
         </div>
       </section>
@@ -184,18 +184,20 @@ export default function AboutPage() {
             comme vocation.
           </h3>
           <p className="text-[16px] leading-[1.75] max-w-[560px]">
-            À la suite d&apos;une formation en chargé de production, Shanna
-            (Caëlya) souhaite créer une structure pour d&apos;autres artistes et
-            son projet personnel.
+            À la suite de sa formation de chargée de production à l&apos;IESA et
+            aux Cours Florent Musique, Shanna décide de créer une structure
+            dédiée à l&apos;accompagnement d&apos;autres artistes, tout en
+            développant son propre projet artistique.
           </p>
           <p className="text-[16px] leading-[1.75] max-w-[560px]">
-            À côté, elle entre en 3e année de Bachelor en Industries Culturelles
-            et Créatives et se spécialise dans la branche production.
+            Actuellement en troisième année de Bachelor Industries Culturelles
+            et Créatives, elle met ses compétences au service du label afin de
+            contribuer à son développement et à son évolution constante.
           </p>
         </div>
         <div
           className="grain aspect-[4/5] w-[64%] mx-auto"
-          style={{ background: "center/cover no-repeat url(/assets/caelya.webp)" }}
+          style={{ background: "center/cover no-repeat url(/assets/caelya2.jpeg)" }}
         />
       </section>
 
@@ -205,7 +207,7 @@ export default function AboutPage() {
           <Eyebrow>Une évidence</Eyebrow>
           <p className="font-serif italic text-[clamp(22px,2.4vw,30px)] leading-[1.5] mt-5 text-ink">
             « L&apos;association entre les deux jeunes filles arrive lors de
-            leur dernière année au Cours Florent. C&apos;est alors une évidence
+            leur dernière année aux Cours Florent. C&apos;est alors une évidence
             pour elles : créer un label, une{" "}
             <em className="text-magenta not-italic uppercase font-display tracking-[0.12em] text-[0.72em]">
               safe place
@@ -239,8 +241,8 @@ export default function AboutPage() {
             rendre la musique plus accessible.
           </p>
           <p className="text-[16px] leading-[1.75] max-w-[620px] italic text-beige-sable/65">
-            ARTémis RECORDS valorise la différence, l&apos;authenticité des
-            artistes qui sortent du lot ou des codes sociaux.
+            ARTémis RECORDS valorise l&apos;authenticité des artistes qui
+            sortent du lot ou des codes sociaux.
           </p>
         </div>
         <div>
@@ -303,14 +305,14 @@ export default function AboutPage() {
           {[
             {
               n: "Caelya",
-              r: "Co-fondatrice · Direction artistique",
-              img: "/assets/caelya.webp",
+              r: "Co-fondatrice · Chargée de production",
+              img: "/assets/caelya2.jpeg",
               bio: "Artiste signée et co-fondatrice. Elle défend un label où l'on n'a pas à choisir entre liberté et structure.",
             },
             {
               n: "Allicyone",
               r: "Co-fondatrice · A&R & Production",
-              img: "/assets/allicyone.webp",
+              img: "/assets/allicyone2.jpeg",
               bio: "Artiste signée et co-fondatrice. Elle repère, accompagne et produit les voix qui refusent le moule.",
             },
           ].map(({ n, r, img, bio }) => (
